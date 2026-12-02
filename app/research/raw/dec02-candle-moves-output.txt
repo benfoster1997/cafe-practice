@@ -1,0 +1,49 @@
+SPREAD at download time (best ask minus best bid, percent of price)
+  XBTGBP: bid 45728.7  ask 45732.5  spread 0.0083%
+  ETHGBP: bid 1279.05  ask 1279.06  spread 0.0008%
+  SOLGBP: bid 55.24  ask 55.3  spread 0.1086%
+  XBTUSD: bid 59524.1  ask 59524.2  spread 0.0002%
+
+ROUND-TRIP COST (percent of the position)
+  taker = two taker fees + the spread once; maker = two maker fees (may not fill)
+  Tier 1 ($0+): maker 0.80% | XBTGBP taker 1.61%, ETHGBP taker 1.60%, SOLGBP taker 1.71%, XBTUSD taker 1.60%
+  Tier 3 ($10K+): maker 0.44% | XBTGBP taker 0.77%, ETHGBP taker 0.76%, SOLGBP taker 0.87%, XBTUSD taker 0.76%
+  Tier 6 ($100K+): maker 0.24% | XBTGBP taker 0.51%, ETHGBP taker 0.50%, SOLGBP taker 0.61%, XBTUSD taker 0.50%
+
+MOVES: absolute close-to-close change per candle, percent
+
+XBTGBP
+  candle   | candles | span       | average | median | 90th pct | Tier 1 ($0+): >taker cost, p* taker, p* maker | Tier 3 ($10K+): >taker cost, p* taker, p* maker | Tier 6 ($100K+): >taker cost, p* taker, p* maker |
+  1 min    |     719 | 12 hours   |  0.027% | 0.000% |   0.096% |   0.0%, never, never |   0.0%, never, never |   0.1%, never, never |
+  5 min    |     719 | 60 hours   |  0.107% | 0.070% |   0.249% |   0.0%, never, never |   0.4%, never, never |   1.7%, never, never |
+  15 min   |     719 | 7 days     |  0.180% | 0.110% |   0.435% |   0.1%, never, never |   2.9%, never, never |   7.2%, never, never |
+  1 hour   |     719 | 30 days    |  0.392% | 0.262% |   0.864% |   2.4%, never, never |  12.2%, never, never |  23.2%, never,   81% |
+  4 hours  |     719 | 120 days   |  0.548% | 0.358% |   1.294% |   6.0%, never, never |  21.4%, never,   90% |  36.6%,   96%,   72% |
+  1 day    |     719 | 719 days   |  1.550% | 1.105% |   3.630% |  35.0%, never,   76% |  60.8%,   75%,   64% |  73.2%,   66%,   58% |
+
+ETHGBP
+  candle   | candles | span       | average | median | 90th pct | Tier 1 ($0+): >taker cost, p* taker, p* maker | Tier 3 ($10K+): >taker cost, p* taker, p* maker | Tier 6 ($100K+): >taker cost, p* taker, p* maker |
+  1 min    |     719 | 12 hours   |  0.023% | 0.000% |   0.082% |   0.0%, never, never |   0.0%, never, never |   0.4%, never, never |
+  5 min    |     719 | 60 hours   |  0.114% | 0.058% |   0.319% |   0.0%, never, never |   0.8%, never, never |   3.2%, never, never |
+  15 min   |     719 | 7 days     |  0.203% | 0.123% |   0.475% |   0.6%, never, never |   3.6%, never, never |   8.9%, never, never |
+  1 hour   |     719 | 30 days    |  0.466% | 0.293% |   0.971% |   3.6%, never, never |  15.9%, never,   97% |  30.0%, never,   76% |
+  4 hours  |     719 | 120 days   |  0.725% | 0.444% |   1.573% |   9.9%, never, never |  31.2%, never,   80% |  45.8%,   85%,   67% |
+  1 day    |     719 | 719 days   |  2.391% | 1.681% |   5.569% |  51.9%,   83%,   67% |  72.3%,   66%,   59% |  80.3%,   60%,   55% |
+
+SOLGBP
+  candle   | candles | span       | average | median | 90th pct | Tier 1 ($0+): >taker cost, p* taker, p* maker | Tier 3 ($10K+): >taker cost, p* taker, p* maker | Tier 6 ($100K+): >taker cost, p* taker, p* maker |
+  1 min    |     719 | 12 hours   |  0.022% | 0.000% |   0.089% |   0.0%, never, never |   0.0%, never, never |   0.3%, never, never |
+  5 min    |     719 | 60 hours   |  0.105% | 0.055% |   0.274% |   0.0%, never, never |   0.3%, never, never |   1.1%, never, never |
+  15 min   |     719 | 7 days     |  0.214% | 0.130% |   0.468% |   0.4%, never, never |   3.3%, never, never |   6.7%, never, never |
+  1 hour   |     719 | 30 days    |  0.523% | 0.352% |   1.162% |   4.0%, never, never |  17.2%, never,   92% |  28.0%, never,   73% |
+  4 hours  |     719 | 120 days   |  0.867% | 0.585% |   1.917% |  14.0%, never,   96% |  34.9%, never,   75% |  48.3%,   85%,   64% |
+  1 day    |     719 | 719 days   |  2.820% | 2.095% |   6.035% |  56.6%,   80%,   64% |  76.6%,   65%,   58% |  84.8%,   61%,   54% |
+
+XBTUSD
+  candle   | candles | span       | average | median | 90th pct | Tier 1 ($0+): >taker cost, p* taker, p* maker | Tier 3 ($10K+): >taker cost, p* taker, p* maker | Tier 6 ($100K+): >taker cost, p* taker, p* maker |
+  1 min    |     719 | 12 hours   |  0.043% | 0.031% |   0.092% |   0.0%, never, never |   0.0%, never, never |   0.0%, never, never |
+  5 min    |     719 | 60 hours   |  0.117% | 0.089% |   0.251% |   0.0%, never, never |   0.1%, never, never |   1.1%, never, never |
+  15 min   |     719 | 7 days     |  0.184% | 0.119% |   0.399% |   0.3%, never, never |   3.1%, never, never |   6.8%, never, never |
+  1 hour   |     719 | 30 days    |  0.387% | 0.242% |   0.885% |   2.1%, never, never |  12.0%, never, never |  23.5%, never,   81% |
+  4 hours  |     719 | 120 days   |  0.547% | 0.342% |   1.251% |   5.8%, never, never |  20.9%, never,   90% |  37.3%,   96%,   72% |
+  1 day    |     719 | 719 days   |  1.589% | 1.138% |   3.691% |  36.9%, never,   75% |  63.8%,   74%,   64% |  74.0%,   66%,   58% |
